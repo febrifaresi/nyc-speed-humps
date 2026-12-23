@@ -1,0 +1,13 @@
+pandas>=2.2
+pyarrow
+numpy
+scipy
+scikit-learn
+shapely>=2.0
+matplotlib
+pytest
+nbformat
+nbclient
+ipykernel
+streamlit>=1.40
+plotly>=5.24

@@ -1,0 +1,25 @@
+body { font-family: 'Libre Franklin', Arial, sans-serif; color: #14213d; }
+section { padding: 128px; background: #f1f6fc; }
+.night { background: #0f1e3c; color: #f3f7fc; }
+h1, h2 { font-family: 'Limelight', Georgia, serif; font-weight: 400; }
+h1 { font-size: 104px; line-height: 1.05; }
+h2 { font-size: 56px; line-height: 1.16; color: #14213d; }
+.night h2 { color: #f3f7fc; }
+h3 { font-size: 32px; font-weight: 700; line-height: 1.25; }
+p { font-size: 32px; line-height: 1.42; }
+.garland { position: absolute; left: 0; top: 0; width: 1920px; height: 90px; }
+.sign { align-self: flex-start; display: inline-block; background: #1b5e43; color: #f3f7fc; font-size: 24px; font-weight: 700; line-height: 1.2; padding: 10px 22px; border-radius: 6px; border: 3px solid #f3f7fc; box-shadow: 0 0 0 3px #1b5e43; margin-bottom: 30px; }
+.lab { position: absolute; margin: 0; white-space: nowrap; font-size: 24px; line-height: 1.2; }
+.soft { color: #475775; }
+.night .soft { color: #c9d9ec; }
+.b { font-weight: 700; }
+.src { position: absolute; left: 128px; bottom: 64px; width: 1664px; margin: 0; font-size: 24px; line-height: 1; color: #475775; }
+.night .src { color: #c9d9ec; }
+.row { display: flex; gap: 32px; }
+.card { flex: 1; background: #ffffff; border-radius: 14px; border-top: 8px solid #b3202e; padding: 34px 34px 36px; box-shadow: 0 6px 22px rgba(20,33,61,0.10); }
+.card .num { font-family: 'Limelight', Georgia, serif; font-size: 72px; line-height: 1.05; color: #b3202e; margin-bottom: 14px; }
+.card .txt { font-size: 28px; line-height: 1.4; color: #2f3e5c; }
+.card h3 { margin-bottom: 12px; }
+.ndark { background: #1b2f57; border-top-color: #e0a93b; box-shadow: none; }
+.ndark .num { color: #ffd98a; }
+.ndark .txt { color: #dbe6f4; }

@@ -1,0 +1,311 @@
+{
+ "backtest": {
+  "2020-12": {
+   "n_candidates": 3306,
+   "crashes": 10997.0,
+   "rules": {
+    "oldest request first": {
+     "100": 283,
+     "300": 873,
+     "500": 1477
+    },
+    "most crashes in last 3 years": {
+     "100": 1462,
+     "300": 3185,
+     "500": 4363
+    },
+    "Poisson regression": {
+     "100": 1433,
+     "300": 3167,
+     "500": 4425
+    },
+    "gradient boosting": {
+     "100": 1480,
+     "300": 3202,
+     "500": 4445
+    },
+    "random order": {
+     "100": 330.05,
+     "300": 989.0,
+     "500": 1642.85
+    }
+   },
+   "crashes_unique": 9550,
+   "calibration": {
+    "Poisson regression": [
+     12249.560916356002,
+     10997.0
+    ],
+    "gradient boosting": [
+     12159.993813756397,
+     10997.0
+    ]
+   },
+   "poisson_vs_simple_300": [
+    -0.005651491365777028,
+    -0.012088205629161061,
+    0.029273177454038752
+   ]
+  },
+  "2023-12": {
+   "n_candidates": 3039,
+   "crashes": 9821.0,
+   "rules": {
+    "oldest request first": {
+     "100": 245,
+     "300": 766,
+     "500": 1390
+    },
+    "most crashes in last 3 years": {
+     "100": 1407,
+     "300": 3097,
+     "500": 4212
+    },
+    "Poisson regression": {
+     "100": 1384,
+     "300": 3033,
+     "500": 4245
+    },
+    "gradient boosting": {
+     "100": 1427,
+     "300": 2987,
+     "500": 4196
+    },
+    "random order": {
+     "100": 319.1,
+     "300": 940.9,
+     "500": 1585.1
+    }
+   },
+   "crashes_unique": 8643,
+   "calibration": {
+    "Poisson regression": [
+     10910.526816890459,
+     9821.0
+    ],
+    "gradient boosting": [
+     10685.744811832645,
+     9821.0
+    ]
+   },
+   "poisson_vs_simple_300": [
+    -0.020665159832095603,
+    -0.03121209281062233,
+    0.0179807466011281
+   ]
+  }
+ },
+ "calibration_factor": 0.9001398525317975,
+ "busy_limit": 21.0,
+ "blocks_installed_per_year": {
+  "2015": 260,
+  "2016": 295,
+  "2017": 292,
+  "2018": 271,
+  "2019": 185,
+  "2020": 9,
+  "2021": 183,
+  "2022": 167,
+  "2023": 260,
+  "2024": 250,
+  "2025": 205,
+  "2026": 202
+ },
+ "recent_installs": {
+  "n": 674,
+  "past3_mean": 2.4970326409495547
+ },
+ "candidates": {
+  "n": 3234,
+  "in_queue": 672,
+  "beyond_study": 77,
+  "eligible": 3157,
+  "eligible_in_queue": 645
+ },
+ "top": {
+  "100": {
+   "n": 100,
+   "past3_mean": 15.31,
+   "share_unique": 0.9137818419333769,
+   "in_queue": 7,
+   "median_length": 215.33079441994641,
+   "boroughs": {
+    "Brooklyn": 63,
+    "Queens": 17,
+    "Manhattan": 16,
+    "Staten Island": 2,
+    "Bronx": 2
+   },
+   "avoided_per_year": [
+    27.5799797302367,
+    12.965588297094971,
+    43.05624552994833
+   ],
+   "avoided_if_effect_depends_on_length": 22.32929322613295
+  },
+  "300": {
+   "n": 300,
+   "past3_mean": 11.463333333333333,
+   "share_unique": 0.9246874091305612,
+   "in_queue": 18,
+   "median_length": 223.9890042546769,
+   "boroughs": {
+    "Brooklyn": 183,
+    "Queens": 58,
+    "Manhattan": 48,
+    "Staten Island": 7,
+    "Bronx": 4
+   },
+   "avoided_per_year": [
+    63.47756715096311,
+    29.841356296512547,
+    99.09745197888127
+   ],
+   "avoided_if_effect_depends_on_length": 50.59465835413673
+  },
+  "500": {
+   "n": 500,
+   "past3_mean": 9.622,
+   "share_unique": 0.9127000623570983,
+   "in_queue": 35,
+   "median_length": 219.1355949464724,
+   "boroughs": {
+    "Brooklyn": 298,
+    "Queens": 117,
+    "Manhattan": 61,
+    "Staten Island": 14,
+    "Bronx": 10
+   },
+   "avoided_per_year": [
+    88.32115610243726,
+    41.52054349380883,
+    137.88180483926686
+   ],
+   "avoided_if_effect_depends_on_length": 73.85099252595234
+  }
+ },
+ "oldest_first": {
+  "100": {
+   "n": 100,
+   "past3_mean": 2.28,
+   "share_unique": 0.9780701754385965,
+   "in_queue": 1,
+   "median_length": 143.86675826804455,
+   "boroughs": {
+    "Staten Island": 41,
+    "Brooklyn": 35,
+    "Queens": 17,
+    "Manhattan": 4,
+    "Bronx": 3
+   },
+   "avoided_per_year": [
+    5.530312543304432,
+    2.5998480162817024,
+    8.633599337305427
+   ],
+   "avoided_if_effect_depends_on_length": 5.59607801015831
+  },
+  "300": {
+   "n": 300,
+   "past3_mean": 2.56,
+   "share_unique": 0.9622395833333334,
+   "in_queue": 8,
+   "median_length": 161.0255704956473,
+   "boroughs": {
+    "Brooklyn": 99,
+    "Staten Island": 98,
+    "Queens": 86,
+    "Bronx": 10,
+    "Manhattan": 7
+   },
+   "avoided_per_year": [
+    17.917847955665234,
+    8.423336131331753,
+    27.972292528613256
+   ],
+   "avoided_if_effect_depends_on_length": 18.190829186274865
+  },
+  "500": {
+   "n": 500,
+   "past3_mean": 2.884,
+   "share_unique": 0.9507628294036061,
+   "in_queue": 14,
+   "median_length": 167.7051531475803,
+   "boroughs": {
+    "Brooklyn": 184,
+    "Staten Island": 142,
+    "Queens": 122,
+    "Bronx": 44,
+    "Manhattan": 8
+   },
+   "avoided_per_year": [
+    32.38259399348677,
+    15.223339024111988,
+    50.55380502515802
+   ],
+   "avoided_if_effect_depends_on_length": 32.33840548246685
+  }
+ },
+ "queue_200": {
+  "by_crashes": {
+   "n": 200,
+   "past3_mean": 4.56,
+   "share_unique": 0.9649122807017544,
+   "in_queue": 200,
+   "median_length": 207.29805187931618,
+   "boroughs": {
+    "Queens": 113,
+    "Brooklyn": 52,
+    "Staten Island": 24,
+    "Manhattan": 6,
+    "Bronx": 5
+   },
+   "avoided_per_year": [
+    18.64407699684223,
+    8.7647427186242,
+    29.10603868121158
+   ],
+   "avoided_if_effect_depends_on_length": 16.30273388277571
+  },
+  "by_age": {
+   "n": 200,
+   "past3_mean": 1.9,
+   "share_unique": 0.9842105263157894,
+   "in_queue": 200,
+   "median_length": 158.07270637865645,
+   "boroughs": {
+    "Queens": 108,
+    "Staten Island": 47,
+    "Brooklyn": 37,
+    "Manhattan": 6,
+    "Bronx": 2
+   },
+   "avoided_per_year": [
+    9.977265581076919,
+    4.690399308495399,
+    15.575921403067094
+   ],
+   "avoided_if_effect_depends_on_length": 11.474370985661723
+  },
+  "all": {
+   "n": 645,
+   "past3_mean": 1.8248062015503876,
+   "share_unique": 0.9498725573491928,
+   "in_queue": 645,
+   "median_length": 173.88657157439397,
+   "boroughs": {
+    "Queens": 313,
+    "Staten Island": 225,
+    "Brooklyn": 89,
+    "Bronx": 12,
+    "Manhattan": 6
+   },
+   "avoided_per_year": [
+    29.015286742324168,
+    13.64033860440783,
+    45.29696259093814
+   ],
+   "avoided_if_effect_depends_on_length": 30.473229802215887
+  }
+ }
+}
