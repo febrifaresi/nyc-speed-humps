@@ -75,7 +75,7 @@ The simplest rule was selected because the models did not improve on it.
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[NYC Open Data<br/>3 CSV files] --> B[Bronze<br/>raw, stored as text]
     B --> C[Silver<br/>cleaned, treatment defined]
     C --> D[Gold<br/>block by month panel]
