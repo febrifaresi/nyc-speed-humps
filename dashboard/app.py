@@ -28,7 +28,7 @@ st.markdown(f"""<style>{FONT}
 html,body,.stApp,.stApp p,.stApp label,.stApp li,.stApp input,.stApp button{{font-family:'Libre Franklin',Arial,sans-serif}}
 .stApp h1,.stApp h2,.stApp h3{{font-family:'Limelight',Georgia,serif;font-weight:400;color:{INK};letter-spacing:0;padding:0}}
 .stApp h2{{font-size:2rem;margin:.6rem 0 .3rem}} .stApp h3{{font-size:1.3rem;margin:.6rem 0 .2rem}}
-header[data-testid=stHeader]{{background:transparent}} .block-container{{padding:0 2.2rem 0;max-width:1320px}}
+header[data-testid=stHeader]{{background:transparent}} [data-testid=stMain]{{overflow-x:hidden}} .block-container{{padding:0 2.2rem 0;max-width:1320px}}
 .hero{{position:relative;height:430px;margin:-16px calc(50% - 50vw) 0;overflow:hidden;background:#0b1730 url(data:image/svg+xml;base64,{STREET}) right bottom/cover no-repeat}}
 .hero:after{{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,23,48,.82) 0,rgba(11,23,48,.6) 30%,rgba(11,23,48,0) 46%)}}
 [data-testid=stAppDeployButton]{{display:none}} .tile span,.foot,.foot a{{font-family:'Libre Franklin',Arial,sans-serif}}
